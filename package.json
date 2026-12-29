@@ -33,7 +33,7 @@
     "prettier": "1.13.7"
   },
   "dependencies": {
-    "jsdom": "21.1.2",
+    "jsdom": "31.3.0",
     "pretty-html-log": "1.1.1",
     "yields-keycode": "1.1.0"
   },
